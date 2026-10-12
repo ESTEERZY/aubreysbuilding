@@ -53,8 +53,12 @@ const Hero = () => {
           
           {/* The Main Heading */}
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter text-white leading-[1.02] animate-heading-breath uppercase">
-            Its in our <span className="text-gold">Blood</span>
+            It's in our <span className="text-gold">Blood</span>
           </h1>
+
+          <p className="mt-6 text-xs sm:text-sm md:text-base font-bold tracking-[0.25em] uppercase text-white/75 max-w-2xl font-sans">
+            Custom Carpentry &amp; Precision Building &bull; Tasmania
+          </p>
 
         </div>
       </div>

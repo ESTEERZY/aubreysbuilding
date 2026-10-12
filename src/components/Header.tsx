@@ -7,6 +7,7 @@ const Header = () => {
   const navLinks = [
     { name: 'Portfolio', href: '#portfolio' },
     { name: 'Specialties', href: '#features' },
+    { name: 'FAQ', href: '#faq' },
   ]
 
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {

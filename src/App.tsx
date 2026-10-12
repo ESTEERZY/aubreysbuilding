@@ -1,4 +1,4 @@
-import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
 import { Analytics } from '@vercel/analytics/react'
 import Home from './components/Home'
@@ -27,8 +27,11 @@ function App() {
           <Route path="/" element={<Home />} />
           
           {/* Legal / Policy Routes */}
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/privacy-policy.html" element={<PrivacyPolicy />} />
+          <Route path="/terms-of-service" element={<TermsOfService />} />
           <Route path="/terms-of-service.html" element={<TermsOfService />} />
+          <Route path="/sitemap" element={<Sitemap />} />
           <Route path="/sitemap.html" element={<Sitemap />} />
 
           {/* Reusable, Premium Case Study Layout Template Route */}

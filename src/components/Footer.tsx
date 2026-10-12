@@ -1,4 +1,4 @@
-import { Facebook, Twitter, Instagram, Linkedin, Phone, Mail, MapPin, Clock } from 'lucide-react'
+import { Facebook, Instagram, Phone, Mail, MapPin, Clock } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 const Footer = () => {
@@ -6,6 +6,7 @@ const Footer = () => {
     { name: 'Home', href: '#hero' },
     { name: 'About Us', href: '#about' },
     { name: 'Projects', href: '#portfolio' },
+    { name: 'FAQ', href: '#faq' },
     { name: 'Contact', href: '#contact' },
   ]
 
@@ -34,19 +35,7 @@ const Footer = () => {
                 href="#"
                 className="w-12 h-12 bg-white/20 backdrop-blur-md border border-white/50 flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition-all duration-500 rounded-[2px]"
               >
-                <Twitter size={20} strokeWidth={2} />
-              </a>
-              <a
-                href="#"
-                className="w-12 h-12 bg-white/20 backdrop-blur-md border border-white/50 flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition-all duration-500 rounded-[2px]"
-              >
                 <Instagram size={20} strokeWidth={2} />
-              </a>
-              <a
-                href="#"
-                className="w-12 h-12 bg-white/20 backdrop-blur-md border border-white/50 flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition-all duration-500 rounded-[2px]"
-              >
-                <Linkedin size={20} strokeWidth={2} />
               </a>
             </div>
           </div>

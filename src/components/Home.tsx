@@ -5,6 +5,7 @@ import Hero from './Hero'
 import About from './About'
 import DesignSignatures from './DesignSignatures'
 import Projects from './Projects'
+import FAQ from './FAQ'
 import Contact from './Contact'
 import Footer from './Footer'
 
@@ -30,6 +31,7 @@ const Home = () => {
       <Projects />
       <About />
       <DesignSignatures />
+      <FAQ />
       <Contact />
       <Footer />
     </>

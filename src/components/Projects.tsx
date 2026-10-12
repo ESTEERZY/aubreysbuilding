@@ -1,4 +1,5 @@
 import { ArrowRight, MapPin, Ruler } from 'lucide-react'
+import { Link } from 'react-router-dom'
 
 const Projects = () => {
   const projects = [
@@ -66,8 +67,9 @@ const Projects = () => {
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               {/* Project Image */}
-              <div 
-                className="w-full lg:w-3/5 relative aspect-[16/10] overflow-hidden rounded-[2px] shadow-2xl border border-white/10 block"
+              <Link 
+                to={project.id !== 'gazebo' ? `/${project.id}.html` : '#portfolio'}
+                className="w-full lg:w-3/5 relative aspect-[16/10] overflow-hidden rounded-[2px] shadow-2xl border border-white/10 block group/img"
               >
                 <img
                   src={project.image}
@@ -76,13 +78,18 @@ const Projects = () => {
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-charcoal/10 group-hover:bg-transparent transition-colors duration-500"></div>
-              </div>
+              </Link>
 
               {/* Case Study Content */}
               <div className="w-full lg:w-2/5 flex flex-col justify-center">
-                <h3 className="text-4xl lg:text-5xl font-bold tracking-tight text-white mb-8 group-hover:text-gold transition-colors duration-500">
-                  {project.title}
-                </h3>
+                <Link
+                  to={project.id !== 'gazebo' ? `/${project.id}.html` : '#portfolio'}
+                  className="inline-block"
+                >
+                  <h3 className="text-4xl lg:text-5xl font-bold tracking-tight text-white mb-8 group-hover:text-gold transition-colors duration-500">
+                    {project.title}
+                  </h3>
+                </Link>
                 
                 <div className="mb-10">
                   <h4 className="text-xs font-bold tracking-[0.2em] text-white/40 uppercase font-sans mb-3">Architectural Intent</h4>
@@ -105,6 +112,18 @@ const Projects = () => {
                     <div className="text-base md:text-lg font-bold text-white">{project.scale} / {project.status}</div>
                   </div>
                 </div>
+
+                {project.id !== 'gazebo' && (
+                  <div className="mt-8 pt-6 border-t border-white/10">
+                    <Link
+                      to={`/${project.id}.html`}
+                      className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.25em] text-gold hover:text-white uppercase transition-colors duration-300 group/link"
+                    >
+                      <span>Explore Full Case Study</span>
+                      <ArrowRight size={14} className="group-hover/link:translate-x-1.5 transition-transform duration-300" />
+                    </Link>
+                  </div>
+                )}
               </div>
             </div>
           ))}

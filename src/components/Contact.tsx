@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Phone, Mail, MapPin, Clock } from 'lucide-react';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -49,27 +49,79 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 bg-charcoal border-t border-white/10 relative overflow-hidden">
+    <section id="contact" className="py-16 md:py-20 lg:py-24 bg-charcoal border-t border-white/10 relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-gradient-stops))] from-white/5 via-charcoal to-charcoal"></div>
 
-      <div className="container mx-auto px-6 lg:px-12 relative z-10">
-        <div className="grid lg:grid-cols-5 gap-12 items-start">
+      <div className="container mx-auto px-6 lg:px-12 relative z-10 max-w-6xl">
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left: Contact Info */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="lg:col-span-2 space-y-8"
+            className="lg:col-span-5 space-y-6"
           >
+            <div className="flex items-center gap-3">
+              <span className="w-8 h-px bg-gold"></span>
+              <span className="text-gold text-xs font-bold tracking-[0.25em] uppercase">Direct Consultation</span>
+            </div>
 
-            <h2 className="text-5xl lg:text-6xl font-black tracking-tighter text-white leading-tight">
+            <h2 className="text-4xl lg:text-5xl font-black tracking-tighter text-white leading-tight">
               Begin Your <span className="text-gold">Journey.</span>
             </h2>
 
-            <p className="text-xl text-white/60 font-medium leading-relaxed tracking-tight">
-              Tell us about your project. Our consultants will respond within one business day.
+            <p className="text-base lg:text-lg text-white/60 font-medium leading-relaxed tracking-tight">
+              Tell us about your project. Jacob reviews every inquiry directly to discuss structural scope, site conditions, and realistic timelines.
             </p>
+
+            <div className="space-y-3 pt-3 border-t border-white/10">
+              <a 
+                href="tel:0476119012" 
+                className="flex items-center gap-3.5 p-3 rounded-[2px] bg-white/[0.03] border border-white/10 hover:border-gold/50 hover:bg-white/[0.06] transition-all duration-300 group"
+              >
+                <div className="w-9 h-9 rounded-[2px] bg-gold/10 border border-gold/30 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-charcoal transition-colors shrink-0">
+                  <Phone size={16} />
+                </div>
+                <div>
+                  <div className="text-[10px] font-bold tracking-widest text-white/40 uppercase">Direct Line</div>
+                  <div className="text-sm font-bold text-white group-hover:text-gold transition-colors">0476 119 012</div>
+                </div>
+              </a>
+
+              <a 
+                href="mailto:jacob@aubreysbuilding.com.au" 
+                className="flex items-center gap-3.5 p-3 rounded-[2px] bg-white/[0.03] border border-white/10 hover:border-gold/50 hover:bg-white/[0.06] transition-all duration-300 group"
+              >
+                <div className="w-9 h-9 rounded-[2px] bg-gold/10 border border-gold/30 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-charcoal transition-colors shrink-0">
+                  <Mail size={16} />
+                </div>
+                <div className="min-w-0">
+                  <div className="text-[10px] font-bold tracking-widest text-white/40 uppercase">Email Inquiries</div>
+                  <div className="text-sm font-bold text-white group-hover:text-gold transition-colors truncate">jacob@aubreysbuilding.com.au</div>
+                </div>
+              </a>
+
+              <div className="flex items-center gap-3.5 p-3 rounded-[2px] bg-white/[0.03] border border-white/10">
+                <div className="w-9 h-9 rounded-[2px] bg-gold/10 border border-gold/30 flex items-center justify-center text-gold shrink-0">
+                  <MapPin size={16} />
+                </div>
+                <div>
+                  <div className="text-[10px] font-bold tracking-widest text-white/40 uppercase">Service Area</div>
+                  <div className="text-sm font-medium text-white/90">Sheffield, Lake Barrington & North West Coast, TAS</div>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3.5 p-3 rounded-[2px] bg-white/[0.03] border border-white/10">
+                <div className="w-9 h-9 rounded-[2px] bg-gold/10 border border-gold/30 flex items-center justify-center text-gold shrink-0">
+                  <Clock size={16} />
+                </div>
+                <div>
+                  <div className="text-[10px] font-bold tracking-widest text-white/40 uppercase">Response Time</div>
+                  <div className="text-sm font-medium text-white/90">Prompt review within 1 business day</div>
+                </div>
+              </div>
+            </div>
           </motion.div>
 
           {/* Right: Contact Form */}
@@ -78,7 +130,7 @@ const Contact = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="lg:col-span-3 bg-white/5 p-10 lg:p-12 border border-white/10 shadow-[0_8px_40px_rgba(0,0,0,0.3)] rounded-[2px]"
+            className="lg:col-span-7 bg-white/5 p-8 lg:p-10 border border-white/10 shadow-[0_8px_40px_rgba(0,0,0,0.3)] rounded-[2px]"
           >
             {status === 'success' ? (
               <motion.div
@@ -105,10 +157,10 @@ const Contact = () => {
               </motion.div>
             ) : (
               <>
-                <h3 className="text-3xl font-bold text-white mb-2">Request a Consultation</h3>
-                <p className="text-lg text-white/60 mb-8 font-medium tracking-tight">Share your vision. We will be in touch.</p>
+                <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">Request a Consultation</h3>
+                <p className="text-sm md:text-base text-white/60 mb-8 font-medium tracking-tight">Share your vision. We will be in touch.</p>
 
-                <form onSubmit={handleSubmit} className="space-y-6">
+                <form onSubmit={handleSubmit} className="space-y-5">
                   {status === 'error' && (
                     <motion.div
                       initial={{ opacity: 0, y: -5 }}

@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import Footer from './Footer';
+import SEO from './SEO';
 
 const Sitemap = () => {
   return (
     <div className="min-h-screen bg-charcoal text-white flex flex-col justify-between">
+      <SEO title="Site Directory & Overview" description="Explore all project case studies, custom builds, and site navigation for Aubreys Building in Tasmania." canonicalUrl="/sitemap.html" />
       {/* Header / Nav */}
       <header className="border-b border-white/10 py-6 bg-charcoal/80 backdrop-blur-md sticky top-0 z-50">
         <div className="container mx-auto px-6 lg:px-12 flex justify-between items-center">
@@ -48,6 +50,11 @@ const Sitemap = () => {
                 <li>
                   <a href="/#about" className="hover:text-gold transition-colors duration-300 text-lg font-semibold flex items-center gap-2">
                     <span className="text-gold">//</span> About Jacob Aubrey Ray Steers
+                  </a>
+                </li>
+                <li>
+                  <a href="/#faq" className="hover:text-gold transition-colors duration-300 text-lg font-semibold flex items-center gap-2">
+                    <span className="text-gold">//</span> Frequently Asked Questions (FAQ)
                   </a>
                 </li>
                 <li>
