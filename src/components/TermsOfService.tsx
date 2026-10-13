@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import Footer from './Footer';
-import SEO from './SEO';
+import { SEOHead } from './SEOHead';
 
 const TermsOfService = () => {
   return (
     <div className="min-h-screen bg-charcoal text-white flex flex-col justify-between">
-      <SEO title="Terms of Service" description="Terms of Service and building engagement terms for Aubreys Building in Tasmania." canonicalUrl="/terms-of-service.html" />
+      <SEOHead pageKey="terms" />
       {/* Header / Nav */}
       <header className="border-b border-white/10 py-6 bg-charcoal/80 backdrop-blur-md sticky top-0 z-50">
         <div className="container mx-auto px-6 lg:px-12 flex justify-between items-center">

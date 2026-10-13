@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import Footer from './Footer';
-import SEO from './SEO';
+import { SEOHead } from './SEOHead';
 
 const PrivacyPolicy = () => {
   return (
     <div className="min-h-screen bg-charcoal text-white flex flex-col justify-between">
-      <SEO title="Privacy Policy" description="Privacy Policy and client data protection practices for Aubreys Building in Tasmania." canonicalUrl="/privacy-policy.html" />
+      <SEOHead pageKey="privacy" />
       {/* Header / Nav */}
       <header className="border-b border-white/10 py-6 bg-charcoal/80 backdrop-blur-md sticky top-0 z-50">
         <div className="container mx-auto px-6 lg:px-12 flex justify-between items-center">

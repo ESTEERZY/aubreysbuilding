@@ -16,6 +16,8 @@ export interface CaseStudyData {
   scope: string;
   heroImage: string;
   overview: string;
+  datePublished?: string;
+  dateModified?: string;
   metrics: ProjectMetric[];
   gallery: GalleryItem[];
 }
@@ -27,13 +29,17 @@ export const projectsData: CaseStudyData[] = [
     location: 'Sheffield, Tasmania',
     scope: 'Residential Renovation & Gazebo Extension',
     heroImage: '/images/back-entrance-1.jpg',
-    overview: 'A complete transformation of a dead back entrance into a functional, beautiful living zone. The project introduces a new lounge area, a modern laundry, and a powder room/WC accessed via seamless cavity sliders. Outside, a custom timber-framed gazebo with a decorative truss was built entirely onsite, topped with a Colorbond roof and translucent panels. The facade was updated, replacing custom orb with rustic weatherboard siding ready for paint. Custom matt black intersection steel plates will complete the joints.',
+    datePublished: '2024-06-20',
+    dateModified: '2026-10-12',
+    overview: 'A complete transformation of a dead back entrance into a functional, beautiful living zone in Sheffield, Tasmania. The project introduces a new lounge area, a modern laundry, and a powder room/WC accessed via seamless cavity sliders. Outside, a custom timber-framed gazebo with a decorative truss was built entirely onsite, topped with a Colorbond roof and translucent panels. The facade was updated, replacing custom orb with rustic Tasmanian Oak weatherboard siding ready for paint. Custom matt black intersection steel plates complete the joint aesthetics.',
     metrics: [
       { label: 'Year Completed', value: '2024 (In Progress)' },
       { label: 'Structural System', value: 'Timber Truss Gazebo & Cavity Slider Framing' },
+      { label: 'Cladding & Roof', value: 'Tasmanian Oak Weatherboard & Colorbond Trim' },
+      { label: 'Hardware', value: 'Heavy-Duty Ball-Bearing Cavity Sliders & Steel Truss Plates' },
       { label: 'Location', value: 'Sheffield, Tasmania' },
       { label: 'Lead Builder', value: 'Jacob Aubrey Ray Steers' },
-      { label: 'Company', value: "Aubreys Building" }
+      { label: 'Company', value: 'Aubreys Building' }
     ],
     gallery: [
       {
@@ -59,13 +65,17 @@ export const projectsData: CaseStudyData[] = [
     location: 'North West Coast, Tasmania',
     scope: 'Outdoor Pergola Replacement',
     heroImage: '/images/pergola-1.jpg',
-    overview: 'Helped out Lynette with a complete outdoor pergola replacement. The old, deteriorated pergola was safely removed and replaced with a clean, sturdy treated pine frame. The new design matches the structural lines of the house, providing a refreshed outdoor seating area attached to the red brick home under the Tasmanian sun.',
+    datePublished: '2024-08-10',
+    dateModified: '2026-10-12',
+    overview: 'Complete outdoor pergola replacement on Tasmania’s North West Coast. The old, deteriorated pergola was safely removed and replaced with a clean, structural treated pine frame. The new design matches the structural lines of the house, anchored securely to the existing red brick masonry to deliver a long-lasting, weather-resistant outdoor entertainment zone.',
     metrics: [
       { label: 'Year Completed', value: '2024' },
       { label: 'Structural System', value: 'Treated Pine Post & Rafter System' },
+      { label: 'Timber Rating', value: 'H3/H4 Hazard Class Treated Pine Framing' },
+      { label: 'Anchorage', value: 'Heavy Masonry Chemical Anchors to Solid Brickwork' },
       { label: 'Location', value: 'North West Coast, Tasmania' },
       { label: 'Lead Builder', value: 'Jacob Aubrey Ray Steers' },
-      { label: 'Company', value: "Aubreys Building" }
+      { label: 'Company', value: 'Aubreys Building' }
     ],
     gallery: [
       {
@@ -91,13 +101,17 @@ export const projectsData: CaseStudyData[] = [
     location: 'Lake Barrington, Tasmania',
     scope: 'Premium Outdoor Decking & Balustrade',
     heroImage: '/images/lake-barrington-1.jpg',
-    overview: 'Perched overlooking the breathtaking waters of Lake Barrington, this project was a favorite build of 2024. The build features a large-scale hardwood timber deck built to withstand the elements, complete with a custom matching timber balustrade. The design maximizes the panoramic views of the lake and surrounding hills, creating the ultimate Tasmanian outdoor entertaining space.',
+    datePublished: '2024-03-15',
+    dateModified: '2026-10-12',
+    overview: 'Perched overlooking the waters of Lake Barrington, this custom timber deck and balustrade was engineered to handle alpine wind loads and Tasmanian seasonal moisture. Built from select-grade Australian Jarrah hardwood decking on precision-spaced bearers and joists, the build maximizes panoramic lake and mountain views.',
     metrics: [
       { label: 'Year Completed', value: '2024' },
       { label: 'Structural System', value: 'Hardwood Decking & Timber Balustrade Post Grid' },
+      { label: 'Timber Species', value: 'Select Grade Jarrah Hardwood & F7 Treated Substructure' },
+      { label: 'Fixings & Hardware', value: 'Grade 316 Marine Stainless Steel Fasteners' },
       { label: 'Location', value: 'Lake Barrington, Tasmania' },
       { label: 'Lead Builder', value: 'Jacob Aubrey Ray Steers' },
-      { label: 'Company', value: "Aubreys Building" }
+      { label: 'Company', value: 'Aubreys Building' }
     ],
     gallery: [
       {

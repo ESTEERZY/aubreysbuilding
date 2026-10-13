@@ -3,7 +3,8 @@ import { useEffect } from 'react'
 import { ArrowLeft, ArrowRight, MapPin, Check } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { projectsData } from '../data/projectsData'
-import SEO from './SEO'
+import { SEOHead } from './SEOHead'
+import { getBreadcrumbsSchema } from '../utils/seoData'
 
 const CaseStudyTemplate = () => {
   const { id } = useParams<{ id: string }>()
@@ -18,7 +19,7 @@ const CaseStudyTemplate = () => {
   if (!project) {
     return (
       <div className="min-h-screen bg-[#0c0c0c] text-white flex flex-col items-center justify-center p-6">
-        <SEO title="Case Study Not Found" description="The requested build was not found." />
+        <SEOHead title="Case Study Not Found" description="The requested build was not found." />
         <h2 className="text-4xl font-bold font-heading mb-4">Case Study Not Found</h2>
         <p className="text-white/60 mb-8 max-w-md text-center">
           The requested luxury build was not found or is currently undergoing private cataloging.
@@ -34,33 +35,11 @@ const CaseStudyTemplate = () => {
   }
 
   const caseStudySchema = [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://aubreysbuilding.com.au"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Featured Builds",
-          "item": "https://aubreysbuilding.com.au/#portfolio"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": project.title,
-          "item": `https://aubreysbuilding.com.au/${project.id}.html`
-        }
-      ]
-    },
+    getBreadcrumbsSchema(project.title, `/${project.id}.html`),
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
+      "@id": `https://aubreysbuilding.com.au/${project.id}.html#project`,
       "name": project.title,
       "headline": `${project.title} - Custom Build by Aubreys Building`,
       "description": project.overview,
@@ -72,7 +51,8 @@ const CaseStudyTemplate = () => {
       },
       "creator": {
         "@type": "Organization",
-        "name": "Aubreys Building"
+        "name": "Aubreys Building",
+        "@id": "https://aubreysbuilding.com.au/#business"
       },
       "locationCreated": {
         "@type": "Place",
@@ -83,10 +63,10 @@ const CaseStudyTemplate = () => {
 
   return (
     <div className="min-h-screen bg-[#0c0c0c] text-white font-sans overflow-x-hidden selection:bg-gold selection:text-charcoal">
-      <SEO
+      <SEOHead
         title={`${project.title} - ${project.location}`}
         description={project.overview}
-        canonicalUrl={`/${project.id}.html`}
+        canonicalPath={`/${project.id}.html`}
         ogImage={project.heroImage}
         schema={caseStudySchema}
       />
