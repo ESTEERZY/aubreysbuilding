@@ -7,13 +7,15 @@ Aubreys Building is an Australian licensed residential building and carpentry fi
 
 - **Founder & Lead Builder:** Jacob Aubrey Ray Steers
 - **Location:** Sheffield, Tasmania, Australia
-- **Primary Service Areas:** Sheffield, Lake Barrington, Devonport, Latrobe, Cradle Coast, and North West Coast, Tasmania.
+- **Primary Service Areas:** Sheffield, Lake Barrington, Devonport, Latrobe, Ulverstone, Port Sorell, Burnie, Cradle Coast, and North West Coast, Tasmania (`/areas-we-serve/`, `/areas-we-serve/devonport/`, `/areas-we-serve/latrobe/`, `/areas-we-serve/sheffield/`, `/areas-we-serve/ulverstone/`, `/areas-we-serve/port-sorell/`).
 - **Phone:** 0476 119 012
 - **Email:** jacob@aubreysbuilding.com.au
 - **Website:** https://aubreysbuilding.com.au
 - **Operating Hours:** Monday – Friday: 7:00 AM – 5:00 PM | Saturday: By Appointment | Sunday: Closed
 
 ## Core Building Services
+- **Bathroom Renovations (`/bathroom-renovations/`):** Structural wet-area carpentry, subfloor and wall framing checks, floorplan reconfigurations, cavity slider access, and licensed trade coordination for bathroom renovations in Devonport, Sheffield, Latrobe, and North West Tasmania.
+- **Home Building & Extensions (`/home-building/`):** Custom residential home building, home extensions, structural framing, weatherboard exterior updates, and end-to-end project delivery across Devonport and North West Coast Tasmania.
 - **Custom Timber Decks & Patios:** Hardwood decking (including premium Jarrah and Tasmanian timbers), custom balustrading, high-load sub-floor framing, and weather-resistant outdoor living platforms built to withstand Tasmanian alpine and coastal conditions.
 - **Gazebos & Pergolas:** Clean treated pine rafter systems, onsite custom-built timber trusses, decorative matt-black joint plates, and integrated Colorbond roofing with translucent light panels.
 - **Residential Renovations & Extensions:** Floorplan reconfigurations, sub-floor structural reinforcements, cavity slider installations, modern laundry/powder room additions, and rustic Tasmanian Oak weatherboard cladding.

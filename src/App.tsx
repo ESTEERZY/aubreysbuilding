@@ -3,6 +3,14 @@ import { useEffect } from 'react'
 import { Analytics } from '@vercel/analytics/react'
 import Home from './components/Home'
 import CaseStudyTemplate from './components/CaseStudyTemplate'
+import BathroomRenovations from './components/BathroomRenovations'
+import HomeBuilding from './components/HomeBuilding'
+import AreasWeServe from './components/AreasWeServe'
+import AreaDevonport from './components/AreaDevonport'
+import AreaLatrobe from './components/AreaLatrobe'
+import AreaSheffield from './components/AreaSheffield'
+import AreaUlverstone from './components/AreaUlverstone'
+import AreaPortSorell from './components/AreaPortSorell'
 import PrivacyPolicy from './components/PrivacyPolicy'
 import TermsOfService from './components/TermsOfService'
 import Sitemap from './components/Sitemap'
@@ -25,7 +33,27 @@ function App() {
         <Routes>
           {/* Main Portfolio Index */}
           <Route path="/" element={<Home />} />
-          
+
+          {/* Dedicated SEO Service Pages */}
+          <Route path="/bathroom-renovations" element={<BathroomRenovations />} />
+          <Route path="/bathroom-renovations/" element={<BathroomRenovations />} />
+          <Route path="/home-building" element={<HomeBuilding />} />
+          <Route path="/home-building/" element={<HomeBuilding />} />
+
+          {/* Dedicated Location Hub & Town Pages */}
+          <Route path="/areas-we-serve" element={<AreasWeServe />} />
+          <Route path="/areas-we-serve/" element={<AreasWeServe />} />
+          <Route path="/areas-we-serve/devonport" element={<AreaDevonport />} />
+          <Route path="/areas-we-serve/devonport/" element={<AreaDevonport />} />
+          <Route path="/areas-we-serve/latrobe" element={<AreaLatrobe />} />
+          <Route path="/areas-we-serve/latrobe/" element={<AreaLatrobe />} />
+          <Route path="/areas-we-serve/sheffield" element={<AreaSheffield />} />
+          <Route path="/areas-we-serve/sheffield/" element={<AreaSheffield />} />
+          <Route path="/areas-we-serve/ulverstone" element={<AreaUlverstone />} />
+          <Route path="/areas-we-serve/ulverstone/" element={<AreaUlverstone />} />
+          <Route path="/areas-we-serve/port-sorell" element={<AreaPortSorell />} />
+          <Route path="/areas-we-serve/port-sorell/" element={<AreaPortSorell />} />
+
           {/* Legal / Policy Routes */}
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/privacy-policy.html" element={<PrivacyPolicy />} />

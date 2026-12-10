@@ -31,6 +31,7 @@ export const BUSINESS_INFO = {
     'Lake Barrington',
     'Devonport',
     'Latrobe',
+    'Port Sorell',
     'Burnie',
     'Ulverstone',
     'Cradle Coast',
@@ -97,6 +98,121 @@ export const PAGES_SEO: Record<string, PageSEO> = {
     datePublished: '2024-08-10',
     dateModified: '2026-10-12',
     keywords: ['pergola replacement Tasmania', 'treated pine pergola', 'outdoor living North West Coast'],
+  },
+  'bathroom-renovations': {
+    title: 'Bathroom Renovations Devonport | Bathroom Renovator Tasmania | Aubreys Building',
+    description: 'Licensed bathroom renovation in Devonport and North West Tasmania by Aubreys Building. Structural framing, cavity sliders, layout changes, and direct builder coordination.',
+    canonicalPath: '/bathroom-renovations/',
+    ogImage: `${SITE_URL}/images/back-entrance-1.jpg`,
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    keywords: [
+      'bathroom renovation Devonport',
+      'bathroom renovations Devonport',
+      'bathroom renovator Devonport',
+      'bathroom renovation Tasmania',
+      'Devonport bathroom builder',
+      'wet area framing North West Tasmania',
+    ],
+  },
+  'home-building': {
+    title: 'Home Building Devonport & North West Tasmania | Custom Homes & Extensions | Aubreys Building',
+    description: 'Custom home building, residential extensions, and precision carpentry across Devonport and North West Tasmania. Work directly with licensed builder Jacob Aubrey Ray Steers.',
+    canonicalPath: '/home-building/',
+    ogImage: `${SITE_URL}/images/back-entrance-1.jpg`,
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    keywords: [
+      'home building Devonport',
+      'home builder Devonport Tasmania',
+      'custom home builder North West Tasmania',
+      'home extensions Devonport',
+      'residential builder Sheffield Devonport',
+    ],
+  },
+  'areas-we-serve': {
+    title: 'Areas We Serve | North West Coast & Cradle Coast Tasmania | Aubreys Building',
+    description: 'Licensed builder and master carpenter servicing Sheffield, Devonport, Latrobe, Ulverstone, Lake Barrington, Burnie, and North West Coast Tasmania.',
+    canonicalPath: '/areas-we-serve/',
+    ogImage: `${SITE_URL}/images/lake-barrington-1.jpg`,
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    keywords: [
+      'builder North West Tasmania',
+      'builder Devonport Latrobe Sheffield Ulverstone',
+      'carpenter Cradle Coast Tasmania',
+      'Aubreys Building service areas',
+    ],
+  },
+  'area-devonport': {
+    title: 'Builder & Bathroom Renovations Devonport Tasmania | Aubreys Building',
+    description: 'Licensed bathroom renovations, custom home building, extensions, and structural carpentry in Devonport, Tasmania by Aubreys Building.',
+    canonicalPath: '/areas-we-serve/devonport/',
+    ogImage: `${SITE_URL}/images/pergola-1.jpg`,
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    keywords: [
+      'builder Devonport Tasmania',
+      'bathroom renovation Devonport',
+      'home building Devonport',
+      'carpenter Devonport TAS',
+    ],
+  },
+  'area-latrobe': {
+    title: 'Builder & Bathroom Renovations Latrobe Tasmania | Aubreys Building',
+    description: 'Custom residential carpentry, home extensions, structural renovations, and bathroom renovations in Latrobe, Tasmania by Aubreys Building.',
+    canonicalPath: '/areas-we-serve/latrobe/',
+    ogImage: `${SITE_URL}/images/back-entrance-1.jpg`,
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    keywords: [
+      'builder Latrobe Tasmania',
+      'bathroom renovation Latrobe',
+      'home building Latrobe TAS',
+      'carpenter Latrobe Tasmania',
+    ],
+  },
+  'area-sheffield': {
+    title: 'Builder & Carpentry Services Sheffield Tasmania (7306) | Aubreys Building',
+    description: 'Based in Sheffield, TAS 7306. Custom home extensions, timber-truss gazebos, hardwood decks, and bathroom renovations by licensed builder Jacob Aubrey Ray Steers.',
+    canonicalPath: '/areas-we-serve/sheffield/',
+    ogImage: `${SITE_URL}/images/back-entrance-1.jpg`,
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    keywords: [
+      'builder Sheffield Tasmania',
+      'carpenter Sheffield 7306',
+      'home renovations Sheffield TAS',
+      'Lake Barrington builder',
+    ],
+  },
+  'area-ulverstone': {
+    title: 'Builder & Carpentry Services Ulverstone Tasmania | Aubreys Building',
+    description: 'Licensed residential building, home extensions, hardwood decks, pergolas, and bathroom renovations in Ulverstone and the Central Coast, Tasmania.',
+    canonicalPath: '/areas-we-serve/ulverstone/',
+    ogImage: `${SITE_URL}/images/lake-barrington-1.jpg`,
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    keywords: [
+      'builder Ulverstone Tasmania',
+      'home building Ulverstone',
+      'bathroom renovation Ulverstone TAS',
+      'carpenter Ulverstone Tasmania',
+    ],
+  },
+  'area-port-sorell': {
+    title: 'Builder & Bathroom Renovations Port Sorell Tasmania | Aubreys Building',
+    description: 'Coastal-grade bathroom renovations, custom home building, extensions, hardwood decks, and pergolas in Port Sorell, Tasmania by Aubreys Building.',
+    canonicalPath: '/areas-we-serve/port-sorell/',
+    ogImage: `${SITE_URL}/images/lake-barrington-1.jpg`,
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-10',
+    keywords: [
+      'builder Port Sorell Tasmania',
+      'bathroom renovation Port Sorell',
+      'home building Port Sorell TAS',
+      'carpenter Port Sorell Tasmania',
+    ],
   },
   sitemap: {
     title: 'Site Directory & Project Index | Aubreys Building',
@@ -238,3 +354,185 @@ export const getBreadcrumbsSchema = (pageName: string, pagePath: string) => ({
     },
   ],
 });
+
+/**
+ * Generates BreadcrumbList + Service + FAQPage Schema for Service Pages
+ * Reuses existing #business node without duplicating HomeAndConstructionBusiness.
+ */
+export const getServicePageSchema = ({
+  serviceName,
+  serviceType,
+  description,
+  pagePath,
+  ogImage,
+  faqs,
+}: {
+  serviceName: string;
+  serviceType: string;
+  description: string;
+  pagePath: string;
+  ogImage: string;
+  faqs: Array<{ question: string; answer: string }>;
+}) => [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: serviceName,
+        item: `${SITE_URL}${pagePath}`,
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${SITE_URL}${pagePath}#service`,
+    name: serviceName,
+    serviceType,
+    description,
+    url: `${SITE_URL}${pagePath}`,
+    image: ogImage,
+    provider: {
+      '@id': `${SITE_URL}/#business`,
+    },
+    areaServed: BUSINESS_INFO.serviceAreas.map((area) => ({
+      '@type': 'AdministrativeArea',
+      name: area,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${SITE_URL}${pagePath}#faq`,
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  },
+];
+
+/**
+ * Generates BreadcrumbList + CollectionPage Schema for Areas We Serve Hub
+ */
+export const getAreasHubSchema = () => [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Areas We Serve',
+        item: `${SITE_URL}/areas-we-serve/`,
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${SITE_URL}/areas-we-serve/#collection`,
+    name: 'Areas We Serve | Aubreys Building',
+    description:
+      'North West Coast and Cradle Coast Tasmanian communities served by licensed builder Aubreys Building.',
+    url: `${SITE_URL}/areas-we-serve/`,
+    about: {
+      '@id': `${SITE_URL}/#business`,
+    },
+  },
+];
+
+/**
+ * Generates BreadcrumbList + Service + FAQPage Schema for Dedicated Location Pages
+ * References the single root #business entity with accurate areaServed and zero fabricated local addresses.
+ */
+export const getLocationPageSchema = ({
+  locationName,
+  serviceName,
+  description,
+  pagePath,
+  ogImage,
+  areaServedNames,
+  faqs,
+}: {
+  locationName: string;
+  serviceName: string;
+  description: string;
+  pagePath: string;
+  ogImage: string;
+  areaServedNames: string[];
+  faqs: Array<{ question: string; answer: string }>;
+}) => [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Areas We Serve',
+        item: `${SITE_URL}/areas-we-serve/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: locationName,
+        item: `${SITE_URL}${pagePath}`,
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${SITE_URL}${pagePath}#service`,
+    name: serviceName,
+    serviceType: 'Residential Building, Bathroom Renovations & Custom Carpentry',
+    description,
+    url: `${SITE_URL}${pagePath}`,
+    image: ogImage,
+    provider: {
+      '@id': `${SITE_URL}/#business`,
+    },
+    areaServed: areaServedNames.map((name) => ({
+      '@type': 'AdministrativeArea',
+      name,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${SITE_URL}${pagePath}#faq`,
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  },
+];

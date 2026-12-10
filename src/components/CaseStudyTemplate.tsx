@@ -10,6 +10,80 @@ const CaseStudyTemplate = () => {
   const { id } = useParams<{ id: string }>()
   const cleanId = id ? id.replace('.html', '') : ''
   const project = projectsData.find((p) => p.id === cleanId)
+  const relatedProjects = projectsData.filter((p) => p.id !== cleanId)
+
+  const contextualLinksByProject: Record<
+    string,
+    {
+      intro: string
+      services: Array<{ title: string; subtitle: string; to: string }>
+    }
+  > = {
+    'back-entrance-renovation': {
+      intro:
+        'This Sheffield transformation combined structural home extension framing with new laundry and powder room (WC) wet-area carpentry. Explore our core services and nearby Tasmanian builds:',
+      services: [
+        {
+          title: 'Home Building & Residential Extensions',
+          subtitle: 'Custom homes, extensions, weatherboard cladding & floorplan changes across Devonport and Sheffield',
+          to: '/home-building/',
+        },
+        {
+          title: 'Bathroom Renovations Devonport',
+          subtitle: 'Subfloor framing, cavity sliders & wet-area renovations for Devonport and North West Tasmania',
+          to: '/bathroom-renovations/',
+        },
+      ],
+    },
+    'lake-barrington-deck': {
+      intro:
+        'Engineered for alpine moisture and wind exposure near Sheffield and Devonport, this hardwood deck reflects the structural standard behind all Aubreys Building projects:',
+      services: [
+        {
+          title: 'Home Building & Outdoor Carpentry',
+          subtitle: 'Custom homes, residential extensions & alpine-ready timber structures across North West Tasmania',
+          to: '/home-building/',
+        },
+        {
+          title: 'Bathroom Renovations Devonport',
+          subtitle: 'Moisture-resilient structural framing & trade coordination for Devonport bathrooms',
+          to: '/bathroom-renovations/',
+        },
+      ],
+    },
+    'pergola-replacement': {
+      intro:
+        'Replacing aging timber structures on classic North West Coast brick residences requires accurate masonry anchorage and clean framing. See related services and nearby builds:',
+      services: [
+        {
+          title: 'Home Building Devonport & North West Coast',
+          subtitle: 'Structural extensions, masonry tie-ins, weatherboards & custom carpentry',
+          to: '/home-building/',
+        },
+        {
+          title: 'Bathroom Renovations Devonport',
+          subtitle: 'Upgrading wet areas and subfloor framing in established North West brick homes',
+          to: '/bathroom-renovations/',
+        },
+      ],
+    },
+  }
+
+  const contextualLinks = contextualLinksByProject[cleanId] || {
+    intro: 'Explore our residential building services and nearby Tasmanian projects:',
+    services: [
+      {
+        title: 'Home Building & Extensions',
+        subtitle: 'Custom residential building across Devonport and North West Tasmania',
+        to: '/home-building/',
+      },
+      {
+        title: 'Bathroom Renovations Devonport',
+        subtitle: 'Structural wet-area renovations across Devonport and surrounding towns',
+        to: '/bathroom-renovations/',
+      },
+    ],
+  }
 
   // Scroll to top on page load
   useEffect(() => {
@@ -210,6 +284,90 @@ const CaseStudyTemplate = () => {
               </div>
             </div>
 
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Contextual Services, Related Local Builds & Homepage Link */}
+      <section className="py-20 bg-[#111] border-t border-white/5 relative z-10">
+        <div className="container mx-auto px-6 lg:px-12 max-w-6xl space-y-10">
+          <div className="max-w-3xl space-y-3">
+            <span className="text-xs font-bold tracking-[0.25em] text-gold uppercase block">
+              Services &amp; Nearby Builds
+            </span>
+            <h2 className="text-2xl md:text-4xl font-bold font-heading text-white">
+              Related Building Services &amp; Tasmanian Projects
+            </h2>
+            <p className="text-base text-white/70 leading-relaxed">
+              {contextualLinks.intro}
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {contextualLinks.services.map((service) => (
+              <Link
+                key={service.to}
+                to={service.to}
+                className="group p-6 bg-[#0c0c0c] border border-white/10 rounded-[2px] hover:border-gold/50 transition-colors flex flex-col justify-between gap-4"
+              >
+                <div className="space-y-2">
+                  <span className="text-[11px] font-bold tracking-[0.2em] uppercase text-gold">
+                    Core Service
+                  </span>
+                  <h3 className="text-xl font-bold text-white group-hover:text-gold transition-colors">
+                    {service.title}
+                  </h3>
+                  <p className="text-sm text-white/65 leading-relaxed">
+                    {service.subtitle}
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] uppercase text-gold group-hover:text-white transition-colors">
+                  <span>View Service Details</span>
+                  <ArrowRight size={14} aria-hidden="true" />
+                </span>
+              </Link>
+            ))}
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6 pt-2">
+            {relatedProjects.map((related) => (
+              <Link
+                key={related.id}
+                to={`/${related.id}.html`}
+                className="group p-5 bg-[#0c0c0c] border border-white/10 rounded-[2px] hover:border-gold/50 transition-colors flex flex-col justify-between gap-3"
+              >
+                <div>
+                  <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-gold block mb-1">
+                    {related.location}
+                  </span>
+                  <h3 className="text-base font-bold text-white group-hover:text-gold transition-colors">
+                    {related.title}
+                  </h3>
+                </div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.18em] uppercase text-white/70 group-hover:text-gold transition-colors">
+                  <span>View Project</span>
+                  <ArrowRight size={13} aria-hidden="true" />
+                </span>
+              </Link>
+            ))}
+
+            <Link
+              to="/"
+              className="group p-5 bg-[#0c0c0c] border border-white/10 rounded-[2px] hover:border-gold/50 transition-colors flex flex-col justify-between gap-3"
+            >
+              <div>
+                <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-gold block mb-1">
+                  Sheffield &amp; North West Coast
+                </span>
+                <h3 className="text-base font-bold text-white group-hover:text-gold transition-colors">
+                  Aubreys Building Homepage
+                </h3>
+              </div>
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold tracking-[0.18em] uppercase text-white/70 group-hover:text-gold transition-colors">
+                <span>Back to Home</span>
+                <ArrowRight size={13} aria-hidden="true" />
+              </span>
+            </Link>
           </div>
         </div>
       </section>

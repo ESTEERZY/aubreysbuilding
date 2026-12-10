@@ -8,17 +8,20 @@ import Projects from './Projects'
 import FAQ from './FAQ'
 import Contact from './Contact'
 import Footer from './Footer'
+import { SEOHead } from './SEOHead'
 
 const Home = () => {
   const location = useLocation()
 
   useEffect(() => {
-    // If state contains scrollToContact, smooth scroll to the contact form block
-    if (location.state?.scrollToContact) {
-      const contactSection = document.getElementById('contact')
-      if (contactSection) {
+    const state = location.state as { scrollToContact?: boolean; scrollToSection?: string } | null
+    const targetId = state?.scrollToContact ? 'contact' : state?.scrollToSection
+
+    if (targetId) {
+      const targetElement = document.getElementById(targetId)
+      if (targetElement) {
         setTimeout(() => {
-          contactSection.scrollIntoView({ behavior: 'smooth' })
+          targetElement.scrollIntoView({ behavior: 'smooth' })
         }, 150)
       }
     }
@@ -26,13 +29,16 @@ const Home = () => {
 
   return (
     <>
+      <SEOHead pageKey="home" />
       <Header />
-      <Hero />
-      <Projects />
-      <About />
-      <DesignSignatures />
-      <FAQ />
-      <Contact />
+      <main>
+        <Hero />
+        <Projects />
+        <About />
+        <DesignSignatures />
+        <FAQ />
+        <Contact />
+      </main>
       <Footer />
     </>
   )

@@ -33,13 +33,28 @@ const Sitemap = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 text-white/80">
-            {/* Main Sections */}
+            {/* Main Sections & Services */}
             <div className="space-y-6">
-              <h2 className="text-2xl font-bold text-white border-b border-white/10 pb-2">Main Sections</h2>
+              <h2 className="text-2xl font-bold text-white border-b border-white/10 pb-2">Services &amp; Main Sections</h2>
               <ul className="space-y-3">
                 <li>
                   <Link to="/" className="hover:text-gold transition-colors duration-300 text-lg font-semibold flex items-center gap-2">
                     <span className="text-gold">//</span> Home Page
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/bathroom-renovations/" className="hover:text-gold transition-colors duration-300 text-lg font-semibold flex items-center gap-2">
+                    <span className="text-gold">//</span> Bathroom Renovations Devonport
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/home-building/" className="hover:text-gold transition-colors duration-300 text-lg font-semibold flex items-center gap-2">
+                    <span className="text-gold">//</span> Home Building &amp; Extensions
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/areas-we-serve/" className="hover:text-gold transition-colors duration-300 text-lg font-semibold flex items-center gap-2">
+                    <span className="text-gold">//</span> Areas We Serve
                   </Link>
                 </li>
                 <li>
@@ -82,6 +97,43 @@ const Sitemap = () => {
                 <li>
                   <Link to="/lake-barrington-deck.html" className="hover:text-gold transition-colors duration-300 text-base font-medium flex items-center gap-2">
                     <span className="text-gold">•</span> Jarrah Deck
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Areas We Serve */}
+            <div className="space-y-6 md:col-span-2">
+              <h2 className="text-2xl font-bold text-white border-b border-white/10 pb-2">Areas We Serve</h2>
+              <ul className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+                <li>
+                  <Link to="/areas-we-serve/" className="hover:text-gold transition-colors duration-300 text-base font-medium flex items-center gap-2">
+                    <span className="text-gold">•</span> Areas We Serve Hub
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/areas-we-serve/devonport/" className="hover:text-gold transition-colors duration-300 text-base font-medium flex items-center gap-2">
+                    <span className="text-gold">•</span> Devonport, Tasmania
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/areas-we-serve/latrobe/" className="hover:text-gold transition-colors duration-300 text-base font-medium flex items-center gap-2">
+                    <span className="text-gold">•</span> Latrobe, Tasmania
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/areas-we-serve/sheffield/" className="hover:text-gold transition-colors duration-300 text-base font-medium flex items-center gap-2">
+                    <span className="text-gold">•</span> Sheffield (7306), Tasmania
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/areas-we-serve/ulverstone/" className="hover:text-gold transition-colors duration-300 text-base font-medium flex items-center gap-2">
+                    <span className="text-gold">•</span> Ulverstone, Tasmania
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/areas-we-serve/port-sorell/" className="hover:text-gold transition-colors duration-300 text-base font-medium flex items-center gap-2">
+                    <span className="text-gold">•</span> Port Sorell, Tasmania
                   </Link>
                 </li>
               </ul>
