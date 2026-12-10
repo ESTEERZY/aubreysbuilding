@@ -36,6 +36,11 @@ const ServicePageLayout = ({
   faqs,
   children,
 }: ServicePageLayoutProps) => {
+  // Breadcrumb labels describe the page without repeating the decorative eyebrow or H1.
+  const breadcrumbLabel = pageKey === 'bathroom-renovations'
+    ? 'Bathroom Renovations'
+    : 'Home Building'
+
   const scrollToContact = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault()
     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
@@ -64,7 +69,7 @@ const ServicePageLayout = ({
                   <ChevronRight size={14} className="text-gold/60" />
                 </li>
                 <li aria-current="page" className="text-gold">
-                  {eyebrow}
+                  {breadcrumbLabel}
                 </li>
               </ol>
             </nav>
@@ -89,157 +94,3 @@ const ServicePageLayout = ({
                 <div className="flex flex-wrap items-center gap-4 pt-3">
                   <a
                     href="#contact"
-                    onClick={scrollToContact}
-                    className="group bg-gold text-charcoal px-8 py-4 text-sm font-bold tracking-widest uppercase hover:bg-white transition-all duration-300 inline-flex items-center gap-3 rounded-[2px]"
-                  >
-                    <span>{primaryCtaLabel}</span>
-                    <ArrowRight
-                      size={18}
-                      aria-hidden="true"
-                      className="group-hover:translate-x-1.5 transition-transform duration-300"
-                    />
-                  </a>
-
-                  <a
-                    href="tel:0476119012"
-                    className="border border-white/20 text-white px-7 py-4 text-sm font-bold tracking-widest uppercase hover:border-gold hover:text-gold transition-all duration-300 inline-flex items-center gap-2.5 rounded-[2px]"
-                  >
-                    <Phone size={16} aria-hidden="true" className="text-gold" />
-                    <span>Call 0476 119 012</span>
-                  </a>
-                </div>
-
-                <div className="pt-4 flex flex-wrap gap-x-8 gap-y-3 text-xs font-bold tracking-[0.15em] uppercase text-white/60 border-t border-white/10">
-                  <span className="inline-flex items-center gap-2">
-                    <ShieldCheck size={15} className="text-gold" aria-hidden="true" />
-                    Licensed Builder &amp; Master Carpenter
-                  </span>
-                  <span className="inline-flex items-center gap-2">
-                    <MapPin size={15} className="text-gold" aria-hidden="true" />
-                    Devonport, Sheffield &amp; North West Coast TAS
-                  </span>
-                </div>
-              </div>
-
-              <div className="lg:col-span-5">
-                <figure className="relative rounded-[2px] overflow-hidden border border-white/10 shadow-2xl bg-darkgray">
-                  <img
-                    src={heroImage}
-                    alt={heroImageAlt}
-                    width={1024}
-                    height={770}
-                    fetchPriority="high"
-                    className="w-full aspect-[4/3] object-cover"
-                  />
-                  <figcaption className="px-5 py-3.5 text-xs text-white/65 border-t border-white/10 bg-[#111]">
-                    {heroImageAlt}
-                  </figcaption>
-                </figure>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Main Long-Form Service Content */}
-        {children}
-
-        {/* Direct Builder / Local Authority Band */}
-        <section className="py-16 md:py-20 bg-darkgray border-t border-white/10">
-          <div className="container mx-auto px-6 lg:px-12 max-w-6xl">
-            <div className="grid md:grid-cols-12 gap-8 lg:gap-12 items-center bg-charcoal border border-white/10 p-8 md:p-10 rounded-[2px]">
-              <div className="md:col-span-4 max-w-[260px] mx-auto w-full">
-                <img
-                  src="/images/director.jpg"
-                  alt="Jacob Aubrey Ray Steers, Licensed Builder and Founder of Aubreys Building"
-                  width={720}
-                  height={960}
-                  loading="lazy"
-                  className="w-full aspect-[4/5] object-cover object-top rounded-[2px] border border-white/10"
-                />
-              </div>
-              <div className="md:col-span-8 space-y-4">
-                <span className="text-xs font-bold tracking-[0.25em] text-gold uppercase block">
-                  Direct Builder Consultation
-                </span>
-                <h2 className="text-2xl md:text-4xl font-bold text-white">
-                  Work Directly With Jacob Aubrey Ray Steers
-                </h2>
-                <p className="text-base md:text-lg text-white/75 leading-relaxed">
-                  Building quality since 2016 from our base in Sheffield (7306), Aubreys Building takes on residential projects across Devonport, Latrobe, Lake Barrington, Burnie, Ulverstone, and the Cradle Coast. Every quote is inspected, scoped, and built with hands-on care—no middlemen, no handoffs to unfamiliar salespeople.
-                </p>
-                <blockquote className="pl-4 border-l-2 border-gold/50 text-white/90 italic text-base">
-                  “Square, Level &amp; Plumb. Plan - Start - Finish &amp; we worry about the in between.”
-                </blockquote>
-                <div className="pt-2 flex flex-wrap gap-4">
-                  <a
-                    href="#contact"
-                    onClick={scrollToContact}
-                    className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] uppercase text-gold hover:text-white transition-colors"
-                  >
-                    <span>Book an Onsite Inspection</span>
-                    <ArrowRight size={14} aria-hidden="true" />
-                  </a>
-                  <Link
-                    to="/"
-                    className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] uppercase text-white/70 hover:text-gold transition-colors"
-                  >
-                    <span>Return to Aubreys Building Home</span>
-                    <ArrowRight size={14} aria-hidden="true" />
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Frequently Asked Questions */}
-        <section id="faq" className="py-20 md:py-24 bg-[#0c0c0c] border-t border-white/10">
-          <div className="container mx-auto px-6 lg:px-12 max-w-5xl">
-            <div className="text-center max-w-3xl mx-auto mb-14 space-y-4">
-              <div className="inline-flex items-center gap-2 text-gold text-xs font-bold tracking-[0.25em] uppercase">
-                <HelpCircle size={14} aria-hidden="true" />
-                <span>Answers &amp; Local Guidance</span>
-              </div>
-              <h2 className="text-3xl md:text-5xl font-black tracking-tight text-white">
-                {faqHeading}
-              </h2>
-              <p className="text-base md:text-lg text-white/65 leading-relaxed">
-                {faqIntro}
-              </p>
-            </div>
-
-            <div className="space-y-4">
-              {faqs.map((faq, index) => (
-                <details
-                  key={faq.question}
-                  open={index === 0}
-                  className="group border border-white/10 rounded-[2px] bg-white/[0.02] overflow-hidden transition-colors duration-300 hover:border-gold/40"
-                >
-                  <summary className="list-none cursor-pointer w-full text-left px-6 md:px-8 py-5 md:py-6 flex justify-between items-center gap-4 text-lg md:text-xl font-bold text-white tracking-tight select-none [&::-webkit-details-marker]:hidden">
-                    <span>{faq.question}</span>
-                    <span
-                      aria-hidden="true"
-                      className="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center shrink-0 text-gold transition-transform duration-300 group-open:rotate-180 group-open:bg-gold/10 group-open:border-gold/30"
-                    >
-                      <ChevronDown size={18} />
-                    </span>
-                  </summary>
-                  <div className="px-6 md:px-8 pb-6 md:pb-7 pt-2 text-base md:text-lg text-white/75 leading-relaxed border-t border-white/5">
-                    <p>{faq.answer}</p>
-                  </div>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Embedded Contact / Quote Form */}
-        <Contact />
-      </main>
-
-      <Footer />
-    </div>
-  )
-}
-
-export default ServicePageLayout
