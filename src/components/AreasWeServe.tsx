@@ -43,13 +43,6 @@ const AreasWeServe = () => {
             </nav>
 
             <div className="max-w-4xl space-y-6">
-              <div className="inline-flex items-center gap-3">
-                <span className="w-8 h-px bg-gold" />
-                <span className="text-gold text-xs font-bold tracking-[0.25em] uppercase">
-                  North West Coast &amp; Cradle Coast Tasmania
-                </span>
-              </div>
-
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.06]">
                 Areas We Serve Across <span className="text-gold">North West Tasmania</span>
               </h1>

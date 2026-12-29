@@ -76,7 +76,6 @@ const HomeBuilding = () => {
     <ServicePageLayout
       pageKey="home-building"
       schema={schema}
-      eyebrow="New Home Builders Devonport"
       h1={
         <>
           New Home Builders <span className="text-gold">Devonport</span> &amp; Residential Extensions
@@ -99,9 +98,6 @@ const HomeBuilding = () => {
         <div className="container mx-auto px-6 lg:px-12 max-w-6xl">
           <div className="grid lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7 space-y-6">
-              <span className="text-xs font-bold tracking-[0.25em] text-gold uppercase block">
-                New Home Builders Devonport
-              </span>
               <h2 className="text-3xl md:text-5xl font-bold text-white leading-tight">
                 Custom Homes, Extensions &amp; Precision Framing From the Ground Up
               </h2>

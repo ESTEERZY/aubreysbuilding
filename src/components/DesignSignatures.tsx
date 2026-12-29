@@ -52,14 +52,11 @@ const DesignSignatures = () => {
           transition={{ duration: 0.6 }}
           className="text-center max-w-3xl mx-auto space-y-4"
         >
-          <span className="text-gold text-xs font-bold tracking-[0.25em] uppercase block">
-            Builders Devonport &amp; North West Tasmania
-          </span>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter text-white leading-tight">
             Core Building <span className="text-gold">Services</span>
           </h2>
           <p className="text-base md:text-lg text-white/70">
-            Practical bathroom renovations, custom new home builds, extensions, and outdoor carpentry led directly by licensed builder Jacob Aubrey Ray Steers.
+            Bathroom renovations, custom new home builds, extensions, and outdoor carpentry led directly by licensed builder Jacob Aubrey Ray Steers.
           </p>
         </motion.div>
 
@@ -81,9 +78,6 @@ const DesignSignatures = () => {
           </figure>
 
           <div className="lg:col-span-6 space-y-6">
-            <span className="text-xs font-bold tracking-[0.22em] text-gold uppercase block">
-              Devonport &amp; North West Tasmania
-            </span>
             <h3 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
               Bathroom Renovations Devonport
             </h3>
@@ -128,9 +122,6 @@ const DesignSignatures = () => {
         {/* Featured Second Service: Custom New Home Builds */}
         <article className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center p-6 sm:p-8 lg:p-10 bg-darkgray border border-white/10 rounded-[2px]">
           <div className="lg:col-span-6 space-y-6 lg:order-1 order-2">
-            <span className="text-xs font-bold tracking-[0.22em] text-gold uppercase block">
-              New Homes &amp; Structural Extensions
-            </span>
             <h3 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
               Custom New Home Builds
             </h3>
@@ -221,14 +212,11 @@ const DesignSignatures = () => {
         {/* Areas We Serve Strip */}
         <div className="p-8 bg-darkgray border border-white/10 rounded-[2px] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
-            <span className="text-[11px] font-bold tracking-[0.22em] text-gold uppercase block">
-              Service Regions
-            </span>
             <h3 className="text-2xl font-bold text-white">
-              Local Builders Across Devonport, Latrobe, Sheffield, Ulverstone &amp; Port Sorell
+              Builders Across Devonport, Latrobe, Sheffield, Ulverstone &amp; Port Sorell
             </h3>
             <p className="text-sm text-white/70 leading-relaxed">
-              Explore local building guides, bathroom renovation details, and project examples for your town.
+              Local building guides and project examples across North West Tasmania.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3">

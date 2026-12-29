@@ -76,15 +76,17 @@ const BathroomRenovations = () => {
     <ServicePageLayout
       pageKey="bathroom-renovations"
       schema={schema}
-      eyebrow="Bathroom Renovations Devonport"
       h1={
         <>
           Bathroom Renovations <span className="text-gold">Devonport</span> &amp; North West Tasmania
         </>
       }
-      heroLead="Practical, structurally sound bathroom renovations led by licensed builder and master carpenter Jacob Aubrey Ray Steers. Built square, level, and plumb from subfloor framing through to final fit-off across Devonport, Sheffield, Latrobe, and the North West Coast."
-      heroImage="/images/back-entrance-1.jpg"
-      heroImageAlt="Aubreys Building renovation project in North West Tasmania featuring wet-area laundry and powder room framing, cavity sliders, and Tasmanian Oak weatherboards"
+      heroLead="Structurally sound bathroom renovations led by licensed builder and master carpenter Jacob Aubrey Ray Steers across Devonport, Sheffield, Latrobe, and the North West Coast."
+      heroImage="/images/bathroom-renovation-before-after.webp"
+      heroImageAlt="Before and after bathroom renovation concept in Devonport showing modern floating timber vanity, frameless shower screen, and floor-to-ceiling tiles"
+      heroCaption="AI-generated renovation concept — for illustration only."
+      heroImageWidth={1536}
+      heroImageHeight={1024}
       primaryCtaLabel="Request a Bathroom Quote"
       faqHeading={
         <>
@@ -99,9 +101,6 @@ const BathroomRenovations = () => {
         <div className="container mx-auto px-6 lg:px-12 max-w-6xl">
           <div className="grid lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7 space-y-6">
-              <span className="text-xs font-bold tracking-[0.25em] text-gold uppercase block">
-                Bathroom Renovator Devonport
-              </span>
               <h2 className="text-3xl md:text-5xl font-bold text-white leading-tight">
                 Built Properly Behind the Tiles, Not Just on the Surface
               </h2>

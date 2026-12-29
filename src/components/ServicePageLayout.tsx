@@ -19,11 +19,14 @@ import type { ServiceFAQ } from '../data/servicesData'
 interface ServicePageLayoutProps {
   pageKey: 'bathroom-renovations' | 'home-building'
   schema: Array<Record<string, unknown>>
-  eyebrow: string
+  eyebrow?: string
   h1: ReactNode
   heroLead: string
   heroImage: string
   heroImageAlt: string
+  heroCaption?: string
+  heroImageWidth?: number
+  heroImageHeight?: number
   primaryCtaLabel: string
   faqHeading: ReactNode
   faqIntro: string
@@ -34,11 +37,13 @@ interface ServicePageLayoutProps {
 const ServicePageLayout = ({
   pageKey,
   schema,
-  eyebrow,
   h1,
   heroLead,
   heroImage,
   heroImageAlt,
+  heroCaption,
+  heroImageWidth = 1024,
+  heroImageHeight = 770,
   primaryCtaLabel,
   faqHeading,
   faqIntro,
@@ -86,13 +91,6 @@ const ServicePageLayout = ({
 
             <div className="grid lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-3">
-                  <span className="w-8 h-px bg-gold" />
-                  <span className="text-gold text-xs font-bold tracking-[0.25em] uppercase">
-                    {eyebrow}
-                  </span>
-                </div>
-
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.06]">
                   {h1}
                 </h1>
@@ -153,14 +151,16 @@ const ServicePageLayout = ({
                   <img
                     src={heroImage}
                     alt={heroImageAlt}
-                    width={1024}
-                    height={770}
+                    width={heroImageWidth}
+                    height={heroImageHeight}
                     fetchPriority="high"
                     className="w-full aspect-[4/3] object-cover"
                   />
-                  <figcaption className="px-5 py-3.5 text-xs text-white/65 border-t border-white/10 bg-[#111]">
-                    {heroImageAlt}
-                  </figcaption>
+                  {heroCaption && (
+                    <figcaption className="px-5 py-3 text-xs text-white/60 italic border-t border-white/10 bg-[#111]">
+                      {heroCaption}
+                    </figcaption>
+                  )}
                 </figure>
               </div>
             </div>

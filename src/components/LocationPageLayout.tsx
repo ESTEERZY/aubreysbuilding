@@ -20,7 +20,7 @@ interface LocationPageLayoutProps {
   pageKey: keyof typeof PAGES_SEO
   schema: Array<Record<string, unknown>>
   locationName: string
-  eyebrow: string
+  eyebrow?: string
   h1: ReactNode
   heroLead: string
   heroImage: string
@@ -36,7 +36,6 @@ const LocationPageLayout = ({
   pageKey,
   schema,
   locationName,
-  eyebrow,
   h1,
   heroLead,
   heroImage,
@@ -90,13 +89,6 @@ const LocationPageLayout = ({
 
             <div className="grid lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-3">
-                  <span className="w-8 h-px bg-gold" />
-                  <span className="text-gold text-xs font-bold tracking-[0.25em] uppercase">
-                    {eyebrow}
-                  </span>
-                </div>
-
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.06]">
                   {h1}
                 </h1>
