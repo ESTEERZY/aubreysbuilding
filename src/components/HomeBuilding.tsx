@@ -8,8 +8,8 @@ import { getServicePageSchema, PAGES_SEO, SITE_URL } from '../utils/seoData'
 const HomeBuilding = () => {
   const seo = PAGES_SEO['home-building']
   const schema = getServicePageSchema({
-    serviceName: 'Home Building & Residential Extensions Devonport',
-    serviceType: 'Custom Home Building & Residential Carpentry',
+    serviceName: 'New Home Builders Devonport',
+    serviceType: 'New Home Building & Residential Extensions',
     description: seo.description,
     pagePath: seo.canonicalPath,
     ogImage: seo.ogImage || `${SITE_URL}/images/back-entrance-1.jpg`,
@@ -76,15 +76,15 @@ const HomeBuilding = () => {
     <ServicePageLayout
       pageKey="home-building"
       schema={schema}
-      eyebrow="Built With Precision"
+      eyebrow="New Home Builders Devonport"
       h1={
         <>
-          Home Building &amp; Residential Extensions in <span className="text-gold">Devonport</span> &amp; Tasmania
+          New Home Builders <span className="text-gold">Devonport</span> &amp; Residential Extensions
         </>
       }
-      heroLead="Precision carpentry, custom residential building, and structural home extensions across Devonport, Sheffield, Latrobe, and the North West Coast. Delivered hands-on by licensed builder Jacob Aubrey Ray Steers."
+      heroLead="Licensed new home builders in Devonport and North West Tasmania. Custom residential builds, structural extensions, and precision carpentry delivered hands-on by Jacob Aubrey Ray Steers."
       heroImage="/images/lake-barrington-1.jpg"
-      heroImageAlt="Custom Select Grade Jarrah hardwood deck and structural balustrade built by Aubreys Building overlooking Lake Barrington, Tasmania"
+      heroImageAlt="Custom Select Grade Jarrah hardwood deck and balustrade built by Devonport home builders Aubreys Building"
       primaryCtaLabel="Request a Build Consultation"
       faqHeading={
         <>
@@ -100,10 +100,10 @@ const HomeBuilding = () => {
           <div className="grid lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7 space-y-6">
               <span className="text-xs font-bold tracking-[0.25em] text-gold uppercase block">
-                Custom Home Builder Devonport
+                New Home Builders Devonport
               </span>
               <h2 className="text-3xl md:text-5xl font-bold text-white leading-tight">
-                Precision Carpentry at the Heart of Every Home Build
+                Custom Homes, Extensions &amp; Precision Framing From the Ground Up
               </h2>
               <p className="text-base md:text-lg text-white/80 leading-relaxed">
                 Good home building is defined long before paint touches plaster. When framing is cut accurately, bearers and joists are set dead level, and roof trusses are braced properly, every trade that follows—from cladding and window installation to cabinetry and internal doors—fits without compromise.

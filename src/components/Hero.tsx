@@ -49,15 +49,15 @@ const Hero = () => {
 
       {/* Centered content wrapper */}
       <div className="relative z-10 container mx-auto px-6 lg:px-12 py-32 flex flex-col items-center text-center">
-        <div className="max-w-4xl flex flex-col items-center">
+        <div className="max-w-5xl flex flex-col items-center">
           
           {/* The Main Heading */}
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter text-white leading-[1.02] animate-heading-breath uppercase">
-            It's in our <span className="text-gold">Blood</span>
+          <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tighter text-white leading-[1.04] animate-heading-breath uppercase">
+            Builders &amp; <span className="text-gold">Bathroom Renovations</span> Devonport
           </h1>
 
-          <p className="mt-6 text-xs sm:text-sm md:text-base font-bold tracking-[0.25em] uppercase text-white/75 max-w-2xl font-sans">
-            Custom Carpentry &amp; Precision Building &bull; Tasmania
+          <p className="mt-6 text-xs sm:text-sm md:text-base font-bold tracking-[0.25em] uppercase text-white/80 max-w-2xl font-sans">
+            New Home Builders, Extensions &amp; Precision Carpentry &bull; North West Tasmania
           </p>
 
         </div>

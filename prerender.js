@@ -21,17 +21,17 @@ const routes = [
   {
     path: '/',
     filename: 'index.html',
-    title: 'Aubreys Building | Custom Carpentry & Precision Building Tasmania',
-    description: 'Aubreys Building — licensed builder & precision carpentry team based in Sheffield, Tasmania. Specializing in custom hardwood decks, pergolas, renovations, and home extensions.',
+    title: 'Builders Devonport | Bathroom Renovations & New Homes | Aubreys Building',
+    description: 'Licensed builders in Devonport and North West Tasmania. Specialising in bathroom renovations, custom new home builds, extensions, decks, and precision carpentry.',
     ogImage: `${SITE_URL}/images/lake-barrington-1.jpg`,
     semanticContent: `
-      <h1>Aubreys Building | Custom Carpentry & Precision Building Tasmania</h1>
-      <p>Licensed Builder & Master Carpenter Jacob Aubrey Ray Steers. Based in Sheffield, Tasmania.</p>
-      <p>Specializing in custom hardwood timber decks, treated pine pergolas, onsite timber gazebos, bathroom renovations, and home building across Sheffield, Lake Barrington, Devonport, Latrobe, and North West Coast Tasmania.</p>
+      <h1>Builders &amp; Bathroom Renovations Devonport | Aubreys Building</h1>
+      <p>Licensed Builder &amp; Master Carpenter Jacob Aubrey Ray Steers. Based in Sheffield, Tasmania.</p>
+      <p>Specialising in bathroom renovations, custom new home builds, extensions, hardwood timber decks, treated pine pergolas, and onsite gazebos across Devonport, Sheffield, Lake Barrington, Latrobe, Ulverstone, Port Sorell, and North West Coast Tasmania.</p>
       <ul>
         <li><a href="/bathroom-renovations/">Bathroom Renovations Devonport &amp; North West Tasmania</a></li>
-        <li><a href="/home-building/">Home Building &amp; Residential Extensions Devonport</a></li>
-        <li><a href="/areas-we-serve/">Areas We Serve (Devonport, Latrobe, Sheffield, Ulverstone)</a></li>
+        <li><a href="/home-building/">New Home Builders Devonport &amp; Residential Extensions</a></li>
+        <li><a href="/areas-we-serve/">Areas We Serve (Devonport, Latrobe, Sheffield, Ulverstone, Port Sorell)</a></li>
         <li><a href="/back-entrance-renovation.html">Living Area &amp; Gazebo Renovation in Sheffield</a></li>
         <li><a href="/lake-barrington-deck.html">Jarrah Deck Overlooking Lake Barrington</a></li>
         <li><a href="/pergola-replacement.html">Pergola Makeover on North West Coast</a></li>
@@ -42,9 +42,9 @@ const routes = [
   {
     path: '/bathroom-renovations/',
     filename: 'bathroom-renovations/index.html',
-    title: 'Bathroom Renovations Devonport | Bathroom Renovator Tasmania | Aubreys Building',
-    description: 'Licensed bathroom renovation in Devonport and North West Tasmania by Aubreys Building. Structural framing, cavity sliders, layout changes, and direct builder coordination.',
-    ogImage: `${SITE_URL}/images/back-entrance-1.jpg`,
+    title: 'Bathroom Renovations Devonport | Licensed Bathroom Builders | Aubreys Building',
+    description: 'Bathroom renovations in Devonport and North West Tasmania by licensed builder Aubreys Building. Subfloor checks, framing, cavity sliders, and coordinated wet-area trades.',
+    ogImage: `${SITE_URL}/images/bathroom-renovation-before-after.webp`,
     schema: [
       {
         '@context': 'https://schema.org',
@@ -62,7 +62,7 @@ const routes = [
         serviceType: 'Bathroom Renovation & Wet-Area Building',
         description: 'Licensed bathroom renovations in Devonport and across North West Tasmania, covering subfloor repairs, structural wall framing, cavity sliders, layout changes, and coordinated plumbing, electrical, waterproofing, and tiling.',
         url: `${SITE_URL}/bathroom-renovations/`,
-        image: `${SITE_URL}/images/back-entrance-1.jpg`,
+        image: `${SITE_URL}/images/bathroom-renovation-before-after.webp`,
         provider: {
           '@id': `${SITE_URL}/#business`,
         },
@@ -71,6 +71,7 @@ const routes = [
           { '@type': 'AdministrativeArea', name: 'Sheffield' },
           { '@type': 'AdministrativeArea', name: 'Latrobe' },
           { '@type': 'AdministrativeArea', name: 'Ulverstone' },
+          { '@type': 'AdministrativeArea', name: 'Port Sorell' },
           { '@type': 'AdministrativeArea', name: 'Burnie' },
           { '@type': 'AdministrativeArea', name: 'North West Coast Tasmania' },
         ],
@@ -80,15 +81,15 @@ const routes = [
       <h1>Bathroom Renovations Devonport &amp; North West Tasmania</h1>
       <p>Licensed bathroom renovator Jacob Aubrey Ray Steers &mdash; Aubreys Building. Delivering square, level, and plumb bathroom renovations across Devonport, Sheffield, Latrobe, and North West Coast Tasmania.</p>
       <p>Services include subfloor and joist inspections, structural framing, cavity slider installations, layout reconfigurations, and coordinated delivery with licensed plumbers, electricians, waterproofers, and tilers.</p>
-      <p><a href="/">Home</a> | <a href="/home-building/">Home Building Devonport</a> | <a href="/back-entrance-renovation.html">Sheffield Living &amp; Wet-Area Extension</a></p>
+      <p><a href="/">Home</a> | <a href="/home-building/">New Home Builders Devonport</a> | <a href="/back-entrance-renovation.html">Sheffield Living &amp; Wet-Area Extension</a></p>
       <p>Phone: 0476 119 012 | Email: jacob@aubreysbuilding.com.au</p>
     `,
   },
   {
     path: '/home-building/',
     filename: 'home-building/index.html',
-    title: 'Home Building Devonport & North West Tasmania | Custom Homes & Extensions | Aubreys Building',
-    description: 'Custom home building, residential extensions, and precision carpentry across Devonport and North West Tasmania. Work directly with licensed builder Jacob Aubrey Ray Steers.',
+    title: 'New Home Builders Devonport | Custom Homes & Extensions | Aubreys Building',
+    description: 'New home builders in Devonport and North West Tasmania. Custom residential builds, structural extensions, and precision carpentry by Jacob Aubrey Ray Steers.',
     ogImage: `${SITE_URL}/images/back-entrance-1.jpg`,
     schema: [
       {
@@ -96,15 +97,15 @@ const routes = [
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-          { '@type': 'ListItem', position: 2, name: 'Home Building Devonport', item: `${SITE_URL}/home-building/` },
+          { '@type': 'ListItem', position: 2, name: 'New Home Builders Devonport', item: `${SITE_URL}/home-building/` },
         ],
       },
       {
         '@context': 'https://schema.org',
         '@type': 'Service',
         '@id': `${SITE_URL}/home-building/#service`,
-        name: 'Home Building & Residential Extensions Devonport',
-        serviceType: 'Custom Home Building & Residential Carpentry',
+        name: 'New Home Builders Devonport',
+        serviceType: 'New Home Building & Residential Extensions',
         description: 'Custom residential home building, structural extensions, floorplan reconfigurations, weatherboard cladding, and architectural timber structures across Devonport, Sheffield, Lake Barrington, and North West Coast Tasmania.',
         url: `${SITE_URL}/home-building/`,
         image: `${SITE_URL}/images/back-entrance-1.jpg`,
@@ -117,13 +118,14 @@ const routes = [
           { '@type': 'AdministrativeArea', name: 'Lake Barrington' },
           { '@type': 'AdministrativeArea', name: 'Latrobe' },
           { '@type': 'AdministrativeArea', name: 'Ulverstone' },
+          { '@type': 'AdministrativeArea', name: 'Port Sorell' },
           { '@type': 'AdministrativeArea', name: 'Burnie' },
           { '@type': 'AdministrativeArea', name: 'North West Coast Tasmania' },
         ],
       },
     ],
     semanticContent: `
-      <h1>Home Building &amp; Residential Extensions in Devonport &amp; North West Tasmania</h1>
+      <h1>New Home Builders Devonport &amp; Residential Extensions</h1>
       <p>Work directly with licensed builder and master carpenter Jacob Aubrey Ray Steers from Plan to Start to Finish.</p>
       <p>Custom homes, structural extensions, floorplan reconfigurations, Tasmanian Oak weatherboard cladding, hardwood decks, and onsite timber-truss outdoor living structures built for Tasmanian conditions.</p>
       <p><a href="/">Home</a> | <a href="/bathroom-renovations/">Bathroom Renovations Devonport</a> | <a href="/back-entrance-renovation.html">Sheffield Renovation Case Study</a> | <a href="/lake-barrington-deck.html">Lake Barrington Jarrah Deck</a></p>

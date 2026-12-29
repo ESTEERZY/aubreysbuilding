@@ -3,32 +3,32 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aubreysbuilding.com.au/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://aubreysbuilding.com.au/images/lake-barrington-1.jpg</image:loc>
-      <image:title>Aubreys Building - Custom Carpentry &amp; Decks Tasmania</image:title>
+      <image:title>Aubreys Building - Builders Devonport &amp; Custom Carpentry Tasmania</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://aubreysbuilding.com.au/bathroom-renovations/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://aubreysbuilding.com.au/images/back-entrance-1.jpg</image:loc>
+      <image:loc>https://aubreysbuilding.com.au/images/bathroom-renovation-before-after.webp</image:loc>
       <image:title>Bathroom Renovations Devonport &amp; North West Tasmania - Aubreys Building</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://aubreysbuilding.com.au/home-building/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://aubreysbuilding.com.au/images/back-entrance-1.jpg</image:loc>
-      <image:title>Home Building &amp; Residential Extensions Devonport Tasmania - Aubreys Building</image:title>
+      <image:title>New Home Builders Devonport &amp; Residential Extensions - Aubreys Building</image:title>
     </image:image>
   </url>
   <url>

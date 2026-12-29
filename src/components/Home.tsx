@@ -33,9 +33,9 @@ const Home = () => {
       <Header />
       <main>
         <Hero />
+        <DesignSignatures />
         <Projects />
         <About />
-        <DesignSignatures />
         <FAQ />
         <Contact />
       </main>

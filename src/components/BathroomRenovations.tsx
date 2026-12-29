@@ -76,7 +76,7 @@ const BathroomRenovations = () => {
     <ServicePageLayout
       pageKey="bathroom-renovations"
       schema={schema}
-      eyebrow="Quality Craftsmanship"
+      eyebrow="Bathroom Renovations Devonport"
       h1={
         <>
           Bathroom Renovations <span className="text-gold">Devonport</span> &amp; North West Tasmania
@@ -84,7 +84,7 @@ const BathroomRenovations = () => {
       }
       heroLead="Practical, structurally sound bathroom renovations led by licensed builder and master carpenter Jacob Aubrey Ray Steers. Built square, level, and plumb from subfloor framing through to final fit-off across Devonport, Sheffield, Latrobe, and the North West Coast."
       heroImage="/images/back-entrance-1.jpg"
-      heroImageAlt="Aubreys Building Sheffield renovation project featuring interior laundry and powder room framing, cavity sliders, and Tasmanian Oak weatherboard finishes"
+      heroImageAlt="Aubreys Building renovation project in North West Tasmania featuring wet-area laundry and powder room framing, cavity sliders, and Tasmanian Oak weatherboards"
       primaryCtaLabel="Request a Bathroom Quote"
       faqHeading={
         <>
