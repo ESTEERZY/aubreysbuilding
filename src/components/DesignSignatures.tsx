@@ -62,7 +62,7 @@ const DesignSignatures = () => {
 
         {/* Featured First Service: Bathroom Renovations */}
         <article className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center p-6 sm:p-8 lg:p-10 bg-darkgray border border-white/10 rounded-[2px]">
-          <figure className="lg:col-span-6 space-y-2.5">
+          <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-[2px] border border-white/10 bg-[#0c0c0c]">
               <img
                 src="/images/bathroom-renovation-before-after.webp"
@@ -72,10 +72,7 @@ const DesignSignatures = () => {
                 className="w-full h-auto object-cover"
               />
             </div>
-            <figcaption className="text-xs text-white/55 italic">
-              AI-generated renovation concept — for illustration only.
-            </figcaption>
-          </figure>
+          </div>
 
           <div className="lg:col-span-6 space-y-6">
             <h3 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">

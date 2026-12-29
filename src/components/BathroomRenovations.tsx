@@ -84,7 +84,6 @@ const BathroomRenovations = () => {
       heroLead="Structurally sound bathroom renovations led by licensed builder and master carpenter Jacob Aubrey Ray Steers across Devonport, Sheffield, Latrobe, and the North West Coast."
       heroImage="/images/bathroom-renovation-before-after.webp"
       heroImageAlt="Before and after bathroom renovation concept in Devonport showing modern floating timber vanity, frameless shower screen, and floor-to-ceiling tiles"
-      heroCaption="AI-generated renovation concept — for illustration only."
       heroImageWidth={1536}
       heroImageHeight={1024}
       primaryCtaLabel="Request a Bathroom Quote"
